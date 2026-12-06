@@ -134,3 +134,7 @@ plt.xlabel("Época")
 plt.ylabel("Precisión en test")
 plt.legend()
 plt.show()
+
+# Calificación tarea 11: 7.0
+# Rúbrica: base 1 + funcionamiento 4/4 + comentarios 1/1 + claridad 1/1 = 7.0
+# Descuento por atraso: 0 punto(s)
